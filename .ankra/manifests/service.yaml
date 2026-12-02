@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: network-services-operator
+  labels:
+    app.kubernetes.io/name: network-services-operator
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: network-services-operator
+  ports:
+    - name: http
+      port: 80
+      targetPort: 8080
+      protocol: TCP
