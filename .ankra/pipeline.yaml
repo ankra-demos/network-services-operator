@@ -46,6 +46,8 @@ stages:
     needs:
       - "build"
     network: "egress-https"
+    resources:
+      memory: "3Gi"
     scan:
       scanners:
         - "semgrep"
