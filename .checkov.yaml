@@ -1,4 +1,0 @@
-# Vendored third-party Helm charts (cert-manager, Envoy Gateway) are not this
-# repository's code; rendering them exhausts the scan step's memory.
-skip-path:
-  - config/tools
