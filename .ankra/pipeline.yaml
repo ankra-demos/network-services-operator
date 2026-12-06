@@ -34,7 +34,6 @@ stages:
     kind: "build"
     needs:
       - "checkout"
-    timeout: "60m"
     network: "egress-https"
     build:
       provenance: true
